@@ -89,12 +89,13 @@
 <body>
   <div class="box">
     <div class="notice">
-      MỞ CÂY CÙNG BẢO STING
+      BẠN ĐANG VÀO TRANG GÀ BẢO STING
+      Vui lòng trả lời câu hỏi phía dưới !
     </div>
 
     <div class="card">
       <div class="title">Xác minh bạn là con người</div>
-      <div class="question">1 + 2 = Bao nhiêu?</div>
+      <div class="question">2 + 3 = Bao nhiêu?</div>
 
       <input type="text" id="answer" placeholder="">
       <button onclick="verify()">Xác nhận</button>
@@ -107,7 +108,7 @@
     function verify() {
       let ans = document.getElementById("answer").value.trim();
 
-      if (ans === "3") {
+      if (ans === "5") {
         window.location.href = "https://gaviet.top";
       } else {
         alert("Sai rồi! Vui lòng thử lại.");
